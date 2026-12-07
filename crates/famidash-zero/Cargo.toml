@@ -1,0 +1,21 @@
+[package]
+name = "famidash-zero"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Famidash Zero: the real NES game in a NES core"
+
+[[bin]]
+name = "famidash-zero"
+path = "src/main.rs"
+
+[dependencies]
+gh0st-app.workspace = true
+libc.workspace = true
+
+[build-dependencies]
+cc = "1"
+
+[dev-dependencies]
+png = "0.17"

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Famidash Zero
+Comment=The NES game, in a NES core
+Exec=/usr/bin/famidash-zero
+TryExec=/usr/bin/famidash-zero
+Icon=share/images/famidash-zero.png
+Terminal=false
+X-Gh0st-Screen=any
+X-Gh0st-Sandbox=false

@@ -1,0 +1,37 @@
+{
+  "package_name": "famidash-zero",
+  "version": "1.0.0",
+  "app_name": "Famidash Zero",
+  "bin_name": "famidash-zero",
+  "description": "Famidash, the real NES game, in a NES core",
+  "runtime": "native",
+  "caps": [],
+  "store": {
+    "summary": "Famidash, the real NES game, in a NES core",
+    "description": "Famidash Zero runs the real Famidash ROM in QuickNES, so the menu, all 195 huge-ROM levels, the portals, the physics and the music are the game's own.\n\n**The ROM is not included.** Put famidash.nes in ~/.local/share/famidash-zero/, or run `famidash-zero-rom` to fetch the official huge nightly. The huge ROM has every level and song.\n\nControls: Space or Enter jump, Tab Start (pause in a level), S Select (leave a paused level to the level select), Fn+F/X/Z/C arrows, Esc pause and leave, F changes the view.\n\nThe game and its art are Famidash by TFDSoft; QuickNES is Shay Green's LGPL emulator. The ROM is not part of this package.",
+    "categories": [
+      "Games"
+    ],
+    "license": "LGPL-2.1-or-later",
+    "source_repo": "https://github.com/jmas/famidash-zero",
+    "icon": "packaging/famidash-zero/famidash-zero.png",
+    "screenshots": [
+      "store/screenshots/menu.png",
+      "store/screenshots/level.png",
+      "store/screenshots/select.png"
+    ],
+    "share_code": "FDZ0",
+    "author": {
+      "display_name": "jmas"
+    },
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": false,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}
